@@ -1,0 +1,5 @@
+src/Configuration/ConfigurationBaseDeDonnees.ini
+src/Configuration/ConfigurationSite.ini
+.idea/
+.vscode/
+*.log

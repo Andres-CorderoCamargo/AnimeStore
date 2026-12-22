@@ -1,0 +1,6 @@
+; Copier en ConfigurationBaseDeDonnees.ini (non versionné)
+nomHote = "webinfo.iutmontp.univ-montp2.fr"
+nomBaseDeDonnees = "VOTRE_LOGIN_IUT"
+port = "3316"
+login = "VOTRE_LOGIN_IUT"
+motDePasse = "A_REMPLIR_SUR_VOTRE_MACHINE"

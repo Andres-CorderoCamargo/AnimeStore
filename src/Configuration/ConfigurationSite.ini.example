@@ -1,0 +1,6 @@
+; Copier vers ConfigurationSite.ini (ne JAMAIS committer ce fichier)
+poivre = "REMPLACER_PAR_UN_SECRET_ALEATOIRE_DE_24_CARACTERES"
+url_absolue = "http://localhost/BoutiqueManga/web/controleurFrontal.php"
+; Activer en local pour voir les formulaires GET comme dans le TD8
+; En ligne : debug = false pour les formulaires POST
+debug = false

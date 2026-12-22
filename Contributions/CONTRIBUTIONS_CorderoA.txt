@@ -1,0 +1,44 @@
+Nom et prénom : CORDERO Andrés
+
+Fonctionnalité 1 : Utilisateurs
+Ce que j'ai personnellement réalisé :
+Avec le TD fait en cours, j'ai repris la logique des Utilisateurs, en implementant la sécurité dans UtilisateurRepository.
+Pour les messages flash, je ne comprenais pas bien leur fonctionnement car je n'avais pas fini le TD, donc l'IA m'a guidé pour le faire.
+La redirection après l'envoi des mails et la méthode mettreAJour, l'IA m'a guidé pour les écrire.
+
+Principaux fichiers :
+- ControleurUtilisateur.php
+- UtilisateurRepository.php
+
+Fonctionnalité 2 : Produits
+Ce que j'ai personnellement réalisé : Reprenant la logique des TDs réalisés en cours, j'ai contribué avec la gestion
+des produits.
+Pour produits.php et ControleurProduit.php, j'ai repris la même structure du TD avec les trajets,
+sauf qu'ici, l'IA m'a conseillé de mettre des paramètres strictes (que je n'avais pas mis en compte), notamment pour
+la fonction construireDepuisFormulaire, pour vérifier les bonnes valeurs des attributs ou les bons formats (par exemple,
+usage de strlen ou avec mettreAJour qui m'a parue un peu difficile à faire...).
+Pour ProduitRepository.php, aucune difficulté car similaire au TD.
+Pour detail.php, utiliser la fonction estAdministrateur() a été très utile car c'est plus simple de modifier les mangas.
+Pour liste.php, pas de difficulté en dehors des formats (que l'IA m'a recommandé).
+Pour FormulaireCreation, la seule difficulté était la manière de comprendre les jetons pour renvoyer vers le controlleur
+et créer un manga vers la base de donné, l'IA m'a assisté sur cela.
+Pour FormulaireMiseAJour.php, c'était la même chose qu'avec FormulaireCreation mais plus simple car l'IA m'avait expliqué
+comment faire pour l'autre, donc cela était ma preuve de voir si j'avais bien compris.
+
+Principaux fichiers :
+- Produit.php
+- ControleurProduit.php
+- ProduitRepository.php
+- detail.php (produits)
+- liste.php (produits)
+- FormulaireCreation.php
+- FormulaireMiseAJour.php
+
+Fonctionnalité 3 : Gestion de plus d'un exemplaire pour un manga
+Ce que j'ai personnellement réalisé : J'ai modifié le code existant pour pouvoir gèrer la base de données avec plus d'un exemplaire.
+Je sais que sur les consignes n'est pas demandé mais l'implementer a donné l'impression d'un site de e-commerce plus réaliste.
+Comme j'ai touché le code déjà existant, je n'ai pas fait grande chose.
+Principaux fichiers :
+- liste.php (panier)
+- ControleurPanier.php
+

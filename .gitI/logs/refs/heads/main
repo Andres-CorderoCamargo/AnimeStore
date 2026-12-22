@@ -1,0 +1,33 @@
+0000000000000000000000000000000000000000 1f2a4dd3afe5672c6a882fed213bab68dc38a2cd corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795471777 +0100	clone: from gitlabinfo.iutmontp.univ-montp2.fr:devwebprojet/projet-php.git
+1f2a4dd3afe5672c6a882fed213bab68dc38a2cd dea4d0fa536edb34c70263c5a67cc46594ad390c corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795472882 +0100	commit: ADD: Produit.php
+dea4d0fa536edb34c70263c5a67cc46594ad390c f9dad846c682a5570299d993d33948250c5b575e corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795474087 +0100	commit: ADD: ProduitRepository.php
+f9dad846c682a5570299d993d33948250c5b575e fb3a7029d0278361853e996baf9b6e1a62258a98 corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795505107 +0100	commit: ADD: ControleurProduit.php
+fb3a7029d0278361853e996baf9b6e1a62258a98 da767179cdd58b9f1d348894d223ade3d8f88bd6 corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795519670 +0100	commit: ADD: detail.php
+da767179cdd58b9f1d348894d223ade3d8f88bd6 ed80973446ad5325d3dc038ea08f7173c805dd1b corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795530311 +0100	commit: ADD: liste.php
+ed80973446ad5325d3dc038ea08f7173c805dd1b 1772ddc47ea1567ffb4828b2a6e60ac8161d4206 corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795531194 +0100	commit: ADD: FormulaireCreation.php
+1772ddc47ea1567ffb4828b2a6e60ac8161d4206 133c9902a2596e7bdd85b1feaaf276540f337b1a corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795549531 +0100	commit: ADD: formulaireMiseAJour.php
+133c9902a2596e7bdd85b1feaaf276540f337b1a c43b4e18275885d945b004120e44141e589f7ed5 corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795605341 +0100	merge origin/main: Fast-forward
+c43b4e18275885d945b004120e44141e589f7ed5 69a9d7057e2e3db117be212815485be024120a9e corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795632759 +0100	pull: Fast-forward
+69a9d7057e2e3db117be212815485be024120a9e 1e13375e01377e171d48a83f6f2fb6a5101c117f corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795644633 +0100	commit: UPDATE : Ajouter plus d'un exemplaire dans le panier.
+1e13375e01377e171d48a83f6f2fb6a5101c117f d12cf5aa519e9680f684504172b58d72002a76fa corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795648186 +0100	commit: UPDATE : Css (montrer quantité plus petit)+ logos.
+d12cf5aa519e9680f684504172b58d72002a76fa 3be0b90e656ddf9a242dc5660a47a4aad370e6b2 corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795773648 +0100	commit: ADD : logos
+3be0b90e656ddf9a242dc5660a47a4aad370e6b2 4f24fed2867952ebeaf7c2c63724ec3f797009e2 corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795774345 +0100	reset: moving to 4f24fed2
+4f24fed2867952ebeaf7c2c63724ec3f797009e2 1e13375e01377e171d48a83f6f2fb6a5101c117f corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795774412 +0100	reset: moving to 1e13375e
+1e13375e01377e171d48a83f6f2fb6a5101c117f 69a9d7057e2e3db117be212815485be024120a9e corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795774436 +0100	reset: moving to 69a9d7057e2e3db117be212815485be024120a9e
+69a9d7057e2e3db117be212815485be024120a9e 22390c2f5a71380b228c507e8be9d597f3993c24 corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795774475 +0100	reset: moving to 22390c2f5a71380b228c507e8be9d597f3993c24
+22390c2f5a71380b228c507e8be9d597f3993c24 4f24fed2867952ebeaf7c2c63724ec3f797009e2 corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795774523 +0100	reset: moving to 4f24fed2
+4f24fed2867952ebeaf7c2c63724ec3f797009e2 0368526ed8d96488d3e19ea6c91ed5fe130cd3ea corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795777462 +0100	commit: ADD : ControleurUtilisateur
+0368526ed8d96488d3e19ea6c91ed5fe130cd3ea cdc80bcbcbc394e1500ff2d8a13abe675e174041 corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795789370 +0100	commit: ADD: Utilisateur.php + UtilisateurRepository.php (copie des tds)
+cdc80bcbcbc394e1500ff2d8a13abe675e174041 65ddc4e3cd564babbcc4864037b01707a6f65690 corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795792164 +0100	commit: ADD: Vues d'utilisateur
+65ddc4e3cd564babbcc4864037b01707a6f65690 4ee21ce6fbbbd533580b7e35e7f88dc02e84cb2f corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795804508 +0100	commit: ADD : formulaires
+4ee21ce6fbbbd533580b7e35e7f88dc02e84cb2f 4b2d9aa08019ddfb1c28d1c7d0f7b70162e03518 corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795808294 +0100	pull: Fast-forward
+4b2d9aa08019ddfb1c28d1c7d0f7b70162e03518 3e794e3fe6270cdb514c5528f7f88f31946b49ff corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795884448 +0100	commit: ADD: 2 BD extra'
+3e794e3fe6270cdb514c5528f7f88f31946b49ff da3177d39fdd33f718b7aaca417c3836eb461de5 corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795953509 +0100	pull: Fast-forward
+da3177d39fdd33f718b7aaca417c3836eb461de5 acb25374f7d3add17d11f9f44329c41d8e1f3d34 corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795955857 +0100	commit: ADD: Logos
+acb25374f7d3add17d11f9f44329c41d8e1f3d34 bd2e0b2d9514c30f595fb799ace14fe00cc090d9 corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795961549 +0100	commit: UPDATE : Descriptions de mangas dans sql.
+bd2e0b2d9514c30f595fb799ace14fe00cc090d9 7a29cfd0f56e76b37cdba1a1ee7d1c4eb7e257e5 corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795963019 +0100	commit: ADD: Contributions (à finir)
+7a29cfd0f56e76b37cdba1a1ee7d1c4eb7e257e5 00bedc6a65d0cf93bc49ad3032a30d3612a941cb corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1795979501 +0100	pull: Fast-forward
+00bedc6a65d0cf93bc49ad3032a30d3612a941cb e96f04f1a9412ce20502d3251b47915cd9f99e34 corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1797946715 +0100	pull: Fast-forward
+e96f04f1a9412ce20502d3251b47915cd9f99e34 e96f04f1a9412ce20502d3251b47915cd9f99e34 corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1797947358 +0100	Branch: renamed refs/heads/main to refs/heads/main
+e96f04f1a9412ce20502d3251b47915cd9f99e34 e96f04f1a9412ce20502d3251b47915cd9f99e34 corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1797947376 +0100	Branch: renamed refs/heads/main to refs/heads/main
+e96f04f1a9412ce20502d3251b47915cd9f99e34 e96f04f1a9412ce20502d3251b47915cd9f99e34 corderoa <andres.cordero-camargo@etu.umontpellier.fr> 1797947408 +0100	Branch: renamed refs/heads/main to refs/heads/main

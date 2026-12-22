@@ -1,0 +1,58 @@
+Nom et prénom : BOUSIHMAD Zakaria
+
+Fonctionnalité 1 : Sécurité du site
+Ce que j'ai personnellement réalisé :
+J'ai ajouté la protection CSRF, qui vérifie que les formulaires envoyés viennent bien du site, ainsi que la classe MessageFlash, qui affiche les confirmations et les erreurs après une action.
+J'ai aussi ajouté des fichiers .htaccess dans les dossiers src, web et ressources pour sécuriser l'accès à ces dossiers.
+
+Principaux fichiers :
+- src/Lib/ProtectionCsrf.php
+- src/Lib/MessageFlash.php
+- src/.htaccess
+- web/.htaccess
+- ressources/.htaccess
+
+Fonctionnalité 2 : Classes utilitaires (dossier Lib)
+Ce que j'ai personnellement réalisé :
+J'ai ajouté plusieurs classes du dossier Lib : ConnexionUtilisateur pour savoir quel utilisateur est connecté, MotDePasse pour le hachage des mots de passe, VerificationEmail pour la validation des adresses e-mail, et Panier pour gérer le contenu du panier.
+
+Principaux fichiers :
+- src/Lib/ConnexionUtilisateur.php
+- src/Lib/MotDePasse.php
+- src/Lib/VerificationEmail.php
+- src/Lib/Panier.php
+
+Fonctionnalité 3 : Mise en page du site
+Ce que j'ai personnellement réalisé :
+J'ai créé la feuille de style du site, avec un thème manga et sakura, puis je l'ai retravaillée pour améliorer l'apparence des couleurs et des éléments.
+
+Principaux fichiers :
+- ressources/css/navstyle.css
+
+Fonctionnalité 4 : Couvertures des mangas
+Ce que j'ai personnellement réalisé :
+J'ai ajouté les premières images de couverture (One Piece, Naruto, Dragon Ball, Death Note, Demon Slayer, Jujutsu Kaisen) et la classe CouvertureManga, qui fait le lien entre le titre d'un manga et son image.
+J'ai ensuite travaillé sur la correspondance automatique : le nom du fichier image est déduit du titre, ce qui évite de modifier une liste à chaque nouveau manga. J'ai aussi ajouté les images des nouveaux mangas.
+
+Principaux fichiers :
+- ressources/img/ (images .jpg de départ, puis images .png des nouveaux mangas)
+- src/Lib/CouvertureManga.php
+- src/Lib/ImageManga.php
+
+Fonctionnalité 5 : Ajout d'un manga avec image de couverture
+Ce que j'ai personnellement réalisé :
+J'ai ajouté un champ d'import d'image au formulaire de création d'un manga. Le contrôleur vérifie le fichier envoyé (taille, type réel), l'enregistre sous le nom déduit du titre, puis supprime l'image si l'enregistrement du manga échoue.
+
+Principaux fichiers :
+- src/vue/produit/formulaireCreation.php
+- src/Controleur/ControleurProduit.php (méthode creerDepuisFormulaire)
+- src/Lib/ImageManga.php
+
+Fonctionnalité 6 : Barre de recherche dans le catalogue
+Ce que j'ai personnellement réalisé :
+J'ai ajouté une barre de recherche au catalogue qui cherche dans le titre et l'auteur des mangas. La requête est préparée pour éviter les injections SQL, et un message s'affiche si aucun manga ne correspond.
+
+Principaux fichiers :
+- src/Modele/Repository/ProduitRepository.php (méthode rechercher)
+- src/vue/produit/liste.php
+- src/Controleur/ControleurProduit.php (méthode afficherListe)
